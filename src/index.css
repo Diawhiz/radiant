@@ -2,19 +2,21 @@
 
 @theme {
   --color-rose-50: #fff5f7;
-  --color-rose-100: #ffe4e9;
-  --color-rose-500: #f472b6;
+  --color-rose-600: #e11d48;
   --color-sage-900: #1a2417;
-  --color-sage-600: #4a6741;
 }
 
-html {
-  scroll-behavior: smooth;
+@keyframes pulse-price {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.animate-pulse-price {
+  animation: pulse-price 2s infinite ease-in-out;
 }
 
 body {
-  margin: 0;
-  background-color: #fffafb; /* Soft Petal White */
+  background-color: #fffafb;
   color: #1a2417;
-  font-family: 'Inter', system-ui, sans-serif;
+  scroll-behavior: smooth;
 }
