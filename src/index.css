@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-50: #fff5f7;
+  --color-rose-100: #ffe4e9;
+  --color-rose-500: #f472b6;
+  --color-sage-900: #1a2417;
+  --color-sage-600: #4a6741;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #fffafb; /* Soft Petal White */
+  color: #1a2417;
+  font-family: 'Inter', system-ui, sans-serif;
+}
